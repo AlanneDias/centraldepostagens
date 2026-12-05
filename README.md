@@ -12,7 +12,7 @@ Material para qualquer pessoa ou IA ajudar a criar e publicar posts do Studio Al
 
 | Pasta ou arquivo | Conteúdo |
 |---|---|
-| `dados/projetos.json` | 17 projetos (8 sites, 7 identidades visuais, 2 de monograma). Para cada projeto e cada rede: guia de postagem, textos em português e inglês, hashtags, palavras-chave e quais mídias usar. |
+| `simulador.html` | Simulação de posts e carrosséis, prévia de feed 3 × 3, edição local de legendas, checagem de resolução e aprovação manual. “Liberado para postagem” não publica nem agenda. As aprovações ficam no navegador e podem ser exportadas. |\n| `dados/media-manifest.json` | Índice das imagens e vídeos disponíveis em `midia/` para o simulador. |\n| `dados/projetos.json` | 17 projetos (8 sites, 7 identidades visuais, 2 de monograma). Para cada projeto e cada rede: guia de postagem, textos em português e inglês, hashtags, palavras-chave e quais mídias usar. |
 | `dados/hashtags.json` | Hashtags gerais por tipo (site, idv, mono), em PT e EN. |
 | `dados/behance-projetos.json` | Projetos do Behance com descrição, tags e links diretos das imagens (servem de `image_url` para Pins). |
 | `dados/pinterest-pastas.json` | IDs das pastas do Pinterest. |

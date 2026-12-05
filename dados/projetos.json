@@ -53,7 +53,7 @@
   "redes": {
    "pinterest": {
     "guia": {
-     "fmt": "Vídeo ou imagem vertical 2:3 (1000 × 1500).",
+     "fmt": "Pin de imagem padrão: 2:3 (1000 × 1500 px), tamanho recomendado pelo Pinterest. Proporções mais altas podem ser cortadas no feed.",
      "freq": "1 Pin por dia, todo dia.",
      "when": "Noite (20h–23h) e fins de semana.",
      "steps": [
@@ -97,7 +97,7 @@
    },
    "instagram": {
     "guia": {
-     "fmt": "Reels 9:16 · Feed 4:5 (vídeo ou imagem) · Stories 9:16.",
+     "fmt": "Feed e carrossel: 4:5 (1080 × 1350 px), padrão da Central. Reels e Stories: 9:16 (1080 × 1920 px).",
      "freq": "2 a 3 posts no feed por semana, Stories todo dia.",
      "when": "Ter a qui, 11h–13h ou 19h–21h.",
      "steps": [
@@ -153,7 +153,7 @@
    },
    "facebook": {
     "guia": {
-     "fmt": "Vídeo ou imagem 4:5 (1080 × 1350).",
+     "fmt": "Feed: 4:5 (1080 × 1350 px). Reels e Stories: 9:16 (1080 × 1920 px). Para anúncios de Feed, a Meta recomenda 1440 × 1800 px.",
      "freq": "3 posts por semana.",
      "when": "Seg a sex, 9h–12h.",
      "steps": [
@@ -182,7 +182,7 @@
    },
    "linkedin": {
     "guia": {
-     "fmt": "Vídeo ou imagem 4:5.",
+     "fmt": "Post com imagem: 4:5 (1080 × 1350 px), padrão editorial da Central. O LinkedIn aceita proporções de 3:1 a 4:5 e recomenda 1080 px de largura. Para carrossel, revisar a prévia de cada página/documento.",
      "freq": "2 posts por semana.",
      "when": "Ter a qui, 8h–10h.",
      "steps": [
@@ -216,7 +216,7 @@
    },
    "threads": {
     "guia": {
-     "fmt": "Texto curto com 1 imagem 4:5.",
+     "fmt": "Imagem: 4:5 (1080 × 1350 px) como padrão editorial da Central, não como exigência do Threads. A plataforma aceita várias proporções; preserve o enquadramento original quando fizer sentido.",
      "freq": "1 post por dia.",
      "when": "Manhã e fim de tarde.",
      "steps": [
@@ -248,7 +248,7 @@
    },
    "tiktok": {
     "guia": {
-     "fmt": "Vídeo vertical 9:16.",
+     "fmt": "Vídeo vertical: 9:16 (1080 × 1920 px ou superior). Mantenha textos e elementos importantes dentro da área segura da interface.",
      "freq": "3 a 5 vídeos por semana.",
      "when": "19h–22h.",
      "steps": [
@@ -281,7 +281,7 @@
    },
    "dribbble": {
     "guia": {
-     "fmt": "Shot 4:3 (1600 × 1200), imagem ou vídeo de até 24 MB.",
+     "fmt": "Shot: 1600 × 1200 px (4:3) como canvas editorial da Central. O Dribbble exibe o conteúdo em até 1400 px de largura; 4:3 não é proporção obrigatória.",
      "freq": "1 a 2 shots por semana.",
      "when": "Ter a qui, de manhã.",
      "steps": [
@@ -320,7 +320,7 @@
    },
    "behance": {
     "guia": {
-     "fmt": "Capa 4:3 (imagem) e blocos com os vídeos do site em uso.",
+     "fmt": "Capa: mínimo 808 × 632 px. Imagens internas: 1400 px de largura e proporção livre; JPG/PNG em RGB, até 10 MB recomendado.",
      "freq": "1 projeto completo por mês.",
      "when": "Qualquer dia: o que conta é a capa e os campos de criação.",
      "steps": [
@@ -361,7 +361,7 @@
    },
    "galerias": {
     "guia": {
-     "fmt": "Link do site no ar e prints em alta. As galerias são em inglês.",
+     "fmt": "Não existe tamanho universal: confirme os requisitos da galeria de destino. Envie prints em alta resolução, preservando a proporção original.",
      "freq": "Envie cada site uma vez para cada galeria.",
      "when": "Quando o site estiver no domínio final.",
      "steps": [
@@ -453,7 +453,7 @@
   "redes": {
    "pinterest": {
     "guia": {
-     "fmt": "Vídeo ou imagem vertical 2:3 (1000 × 1500).",
+     "fmt": "Pin de imagem padrão: 2:3 (1000 × 1500 px), tamanho recomendado pelo Pinterest. Proporções mais altas podem ser cortadas no feed.",
      "freq": "1 Pin por dia, todo dia.",
      "when": "Noite (20h–23h) e fins de semana.",
      "steps": [
@@ -497,7 +497,7 @@
    },
    "instagram": {
     "guia": {
-     "fmt": "Reels 9:16 · Feed 4:5 (vídeo ou imagem) · Stories 9:16.",
+     "fmt": "Feed e carrossel: 4:5 (1080 × 1350 px), padrão da Central. Reels e Stories: 9:16 (1080 × 1920 px).",
      "freq": "2 a 3 posts no feed por semana, Stories todo dia.",
      "when": "Ter a qui, 11h–13h ou 19h–21h.",
      "steps": [
@@ -553,7 +553,7 @@
    },
    "facebook": {
     "guia": {
-     "fmt": "Vídeo ou imagem 4:5 (1080 × 1350).",
+     "fmt": "Feed: 4:5 (1080 × 1350 px). Reels e Stories: 9:16 (1080 × 1920 px). Para anúncios de Feed, a Meta recomenda 1440 × 1800 px.",
      "freq": "3 posts por semana.",
      "when": "Seg a sex, 9h–12h.",
      "steps": [
@@ -582,7 +582,7 @@
    },
    "linkedin": {
     "guia": {
-     "fmt": "Vídeo ou imagem 4:5.",
+     "fmt": "Post com imagem: 4:5 (1080 × 1350 px), padrão editorial da Central. O LinkedIn aceita proporções de 3:1 a 4:5 e recomenda 1080 px de largura. Para carrossel, revisar a prévia de cada página/documento.",
      "freq": "2 posts por semana.",
      "when": "Ter a qui, 8h–10h.",
      "steps": [
@@ -616,7 +616,7 @@
    },
    "threads": {
     "guia": {
-     "fmt": "Texto curto com 1 imagem 4:5.",
+     "fmt": "Imagem: 4:5 (1080 × 1350 px) como padrão editorial da Central, não como exigência do Threads. A plataforma aceita várias proporções; preserve o enquadramento original quando fizer sentido.",
      "freq": "1 post por dia.",
      "when": "Manhã e fim de tarde.",
      "steps": [
@@ -648,7 +648,7 @@
    },
    "tiktok": {
     "guia": {
-     "fmt": "Vídeo vertical 9:16.",
+     "fmt": "Vídeo vertical: 9:16 (1080 × 1920 px ou superior). Mantenha textos e elementos importantes dentro da área segura da interface.",
      "freq": "3 a 5 vídeos por semana.",
      "when": "19h–22h.",
      "steps": [
@@ -681,7 +681,7 @@
    },
    "dribbble": {
     "guia": {
-     "fmt": "Shot 4:3 (1600 × 1200), imagem ou vídeo de até 24 MB.",
+     "fmt": "Shot: 1600 × 1200 px (4:3) como canvas editorial da Central. O Dribbble exibe o conteúdo em até 1400 px de largura; 4:3 não é proporção obrigatória.",
      "freq": "1 a 2 shots por semana.",
      "when": "Ter a qui, de manhã.",
      "steps": [
@@ -720,7 +720,7 @@
    },
    "behance": {
     "guia": {
-     "fmt": "Capa 4:3 (imagem) e blocos com os vídeos do site em uso.",
+     "fmt": "Capa: mínimo 808 × 632 px. Imagens internas: 1400 px de largura e proporção livre; JPG/PNG em RGB, até 10 MB recomendado.",
      "freq": "1 projeto completo por mês.",
      "when": "Qualquer dia: o que conta é a capa e os campos de criação.",
      "steps": [
@@ -761,7 +761,7 @@
    },
    "galerias": {
     "guia": {
-     "fmt": "Link do site no ar e prints em alta. As galerias são em inglês.",
+     "fmt": "Não existe tamanho universal: confirme os requisitos da galeria de destino. Envie prints em alta resolução, preservando a proporção original.",
      "freq": "Envie cada site uma vez para cada galeria.",
      "when": "Quando o site estiver no domínio final.",
      "steps": [
@@ -853,7 +853,7 @@
   "redes": {
    "pinterest": {
     "guia": {
-     "fmt": "Vídeo ou imagem vertical 2:3 (1000 × 1500).",
+     "fmt": "Pin de imagem padrão: 2:3 (1000 × 1500 px), tamanho recomendado pelo Pinterest. Proporções mais altas podem ser cortadas no feed.",
      "freq": "1 Pin por dia, todo dia.",
      "when": "Noite (20h–23h) e fins de semana.",
      "steps": [
@@ -897,7 +897,7 @@
    },
    "instagram": {
     "guia": {
-     "fmt": "Reels 9:16 · Feed 4:5 (vídeo ou imagem) · Stories 9:16.",
+     "fmt": "Feed e carrossel: 4:5 (1080 × 1350 px), padrão da Central. Reels e Stories: 9:16 (1080 × 1920 px).",
      "freq": "2 a 3 posts no feed por semana, Stories todo dia.",
      "when": "Ter a qui, 11h–13h ou 19h–21h.",
      "steps": [
@@ -953,7 +953,7 @@
    },
    "facebook": {
     "guia": {
-     "fmt": "Vídeo ou imagem 4:5 (1080 × 1350).",
+     "fmt": "Feed: 4:5 (1080 × 1350 px). Reels e Stories: 9:16 (1080 × 1920 px). Para anúncios de Feed, a Meta recomenda 1440 × 1800 px.",
      "freq": "3 posts por semana.",
      "when": "Seg a sex, 9h–12h.",
      "steps": [
@@ -982,7 +982,7 @@
    },
    "linkedin": {
     "guia": {
-     "fmt": "Vídeo ou imagem 4:5.",
+     "fmt": "Post com imagem: 4:5 (1080 × 1350 px), padrão editorial da Central. O LinkedIn aceita proporções de 3:1 a 4:5 e recomenda 1080 px de largura. Para carrossel, revisar a prévia de cada página/documento.",
      "freq": "2 posts por semana.",
      "when": "Ter a qui, 8h–10h.",
      "steps": [
@@ -1016,7 +1016,7 @@
    },
    "threads": {
     "guia": {
-     "fmt": "Texto curto com 1 imagem 4:5.",
+     "fmt": "Imagem: 4:5 (1080 × 1350 px) como padrão editorial da Central, não como exigência do Threads. A plataforma aceita várias proporções; preserve o enquadramento original quando fizer sentido.",
      "freq": "1 post por dia.",
      "when": "Manhã e fim de tarde.",
      "steps": [
@@ -1048,7 +1048,7 @@
    },
    "tiktok": {
     "guia": {
-     "fmt": "Vídeo vertical 9:16.",
+     "fmt": "Vídeo vertical: 9:16 (1080 × 1920 px ou superior). Mantenha textos e elementos importantes dentro da área segura da interface.",
      "freq": "3 a 5 vídeos por semana.",
      "when": "19h–22h.",
      "steps": [
@@ -1081,7 +1081,7 @@
    },
    "dribbble": {
     "guia": {
-     "fmt": "Shot 4:3 (1600 × 1200), imagem ou vídeo de até 24 MB.",
+     "fmt": "Shot: 1600 × 1200 px (4:3) como canvas editorial da Central. O Dribbble exibe o conteúdo em até 1400 px de largura; 4:3 não é proporção obrigatória.",
      "freq": "1 a 2 shots por semana.",
      "when": "Ter a qui, de manhã.",
      "steps": [
@@ -1120,7 +1120,7 @@
    },
    "behance": {
     "guia": {
-     "fmt": "Capa 4:3 (imagem) e blocos com os vídeos do site em uso.",
+     "fmt": "Capa: mínimo 808 × 632 px. Imagens internas: 1400 px de largura e proporção livre; JPG/PNG em RGB, até 10 MB recomendado.",
      "freq": "1 projeto completo por mês.",
      "when": "Qualquer dia: o que conta é a capa e os campos de criação.",
      "steps": [
@@ -1161,7 +1161,7 @@
    },
    "galerias": {
     "guia": {
-     "fmt": "Link do site no ar e prints em alta. As galerias são em inglês.",
+     "fmt": "Não existe tamanho universal: confirme os requisitos da galeria de destino. Envie prints em alta resolução, preservando a proporção original.",
      "freq": "Envie cada site uma vez para cada galeria.",
      "when": "Quando o site estiver no domínio final.",
      "steps": [
@@ -1253,7 +1253,7 @@
   "redes": {
    "pinterest": {
     "guia": {
-     "fmt": "Vídeo ou imagem vertical 2:3 (1000 × 1500).",
+     "fmt": "Pin de imagem padrão: 2:3 (1000 × 1500 px), tamanho recomendado pelo Pinterest. Proporções mais altas podem ser cortadas no feed.",
      "freq": "1 Pin por dia, todo dia.",
      "when": "Noite (20h–23h) e fins de semana.",
      "steps": [
@@ -1297,7 +1297,7 @@
    },
    "instagram": {
     "guia": {
-     "fmt": "Reels 9:16 · Feed 4:5 (vídeo ou imagem) · Stories 9:16.",
+     "fmt": "Feed e carrossel: 4:5 (1080 × 1350 px), padrão da Central. Reels e Stories: 9:16 (1080 × 1920 px).",
      "freq": "2 a 3 posts no feed por semana, Stories todo dia.",
      "when": "Ter a qui, 11h–13h ou 19h–21h.",
      "steps": [
@@ -1353,7 +1353,7 @@
    },
    "facebook": {
     "guia": {
-     "fmt": "Vídeo ou imagem 4:5 (1080 × 1350).",
+     "fmt": "Feed: 4:5 (1080 × 1350 px). Reels e Stories: 9:16 (1080 × 1920 px). Para anúncios de Feed, a Meta recomenda 1440 × 1800 px.",
      "freq": "3 posts por semana.",
      "when": "Seg a sex, 9h–12h.",
      "steps": [
@@ -1382,7 +1382,7 @@
    },
    "linkedin": {
     "guia": {
-     "fmt": "Vídeo ou imagem 4:5.",
+     "fmt": "Post com imagem: 4:5 (1080 × 1350 px), padrão editorial da Central. O LinkedIn aceita proporções de 3:1 a 4:5 e recomenda 1080 px de largura. Para carrossel, revisar a prévia de cada página/documento.",
      "freq": "2 posts por semana.",
      "when": "Ter a qui, 8h–10h.",
      "steps": [
@@ -1416,7 +1416,7 @@
    },
    "threads": {
     "guia": {
-     "fmt": "Texto curto com 1 imagem 4:5.",
+     "fmt": "Imagem: 4:5 (1080 × 1350 px) como padrão editorial da Central, não como exigência do Threads. A plataforma aceita várias proporções; preserve o enquadramento original quando fizer sentido.",
      "freq": "1 post por dia.",
      "when": "Manhã e fim de tarde.",
      "steps": [
@@ -1448,7 +1448,7 @@
    },
    "tiktok": {
     "guia": {
-     "fmt": "Vídeo vertical 9:16.",
+     "fmt": "Vídeo vertical: 9:16 (1080 × 1920 px ou superior). Mantenha textos e elementos importantes dentro da área segura da interface.",
      "freq": "3 a 5 vídeos por semana.",
      "when": "19h–22h.",
      "steps": [
@@ -1481,7 +1481,7 @@
    },
    "dribbble": {
     "guia": {
-     "fmt": "Shot 4:3 (1600 × 1200), imagem ou vídeo de até 24 MB.",
+     "fmt": "Shot: 1600 × 1200 px (4:3) como canvas editorial da Central. O Dribbble exibe o conteúdo em até 1400 px de largura; 4:3 não é proporção obrigatória.",
      "freq": "1 a 2 shots por semana.",
      "when": "Ter a qui, de manhã.",
      "steps": [
@@ -1520,7 +1520,7 @@
    },
    "behance": {
     "guia": {
-     "fmt": "Capa 4:3 (imagem) e blocos com os vídeos do site em uso.",
+     "fmt": "Capa: mínimo 808 × 632 px. Imagens internas: 1400 px de largura e proporção livre; JPG/PNG em RGB, até 10 MB recomendado.",
      "freq": "1 projeto completo por mês.",
      "when": "Qualquer dia: o que conta é a capa e os campos de criação.",
      "steps": [
@@ -1561,7 +1561,7 @@
    },
    "galerias": {
     "guia": {
-     "fmt": "Link do site no ar e prints em alta. As galerias são em inglês.",
+     "fmt": "Não existe tamanho universal: confirme os requisitos da galeria de destino. Envie prints em alta resolução, preservando a proporção original.",
      "freq": "Envie cada site uma vez para cada galeria.",
      "when": "Quando o site estiver no domínio final.",
      "steps": [
@@ -1652,7 +1652,7 @@
   "redes": {
    "pinterest": {
     "guia": {
-     "fmt": "Vídeo ou imagem vertical 2:3 (1000 × 1500).",
+     "fmt": "Pin de imagem padrão: 2:3 (1000 × 1500 px), tamanho recomendado pelo Pinterest. Proporções mais altas podem ser cortadas no feed.",
      "freq": "1 Pin por dia, todo dia.",
      "when": "Noite (20h–23h) e fins de semana.",
      "steps": [
@@ -1696,7 +1696,7 @@
    },
    "instagram": {
     "guia": {
-     "fmt": "Reels 9:16 · Feed 4:5 (vídeo ou imagem) · Stories 9:16.",
+     "fmt": "Feed e carrossel: 4:5 (1080 × 1350 px), padrão da Central. Reels e Stories: 9:16 (1080 × 1920 px).",
      "freq": "2 a 3 posts no feed por semana, Stories todo dia.",
      "when": "Ter a qui, 11h–13h ou 19h–21h.",
      "steps": [
@@ -1752,7 +1752,7 @@
    },
    "facebook": {
     "guia": {
-     "fmt": "Vídeo ou imagem 4:5 (1080 × 1350).",
+     "fmt": "Feed: 4:5 (1080 × 1350 px). Reels e Stories: 9:16 (1080 × 1920 px). Para anúncios de Feed, a Meta recomenda 1440 × 1800 px.",
      "freq": "3 posts por semana.",
      "when": "Seg a sex, 9h–12h.",
      "steps": [
@@ -1781,7 +1781,7 @@
    },
    "linkedin": {
     "guia": {
-     "fmt": "Vídeo ou imagem 4:5.",
+     "fmt": "Post com imagem: 4:5 (1080 × 1350 px), padrão editorial da Central. O LinkedIn aceita proporções de 3:1 a 4:5 e recomenda 1080 px de largura. Para carrossel, revisar a prévia de cada página/documento.",
      "freq": "2 posts por semana.",
      "when": "Ter a qui, 8h–10h.",
      "steps": [
@@ -1815,7 +1815,7 @@
    },
    "threads": {
     "guia": {
-     "fmt": "Texto curto com 1 imagem 4:5.",
+     "fmt": "Imagem: 4:5 (1080 × 1350 px) como padrão editorial da Central, não como exigência do Threads. A plataforma aceita várias proporções; preserve o enquadramento original quando fizer sentido.",
      "freq": "1 post por dia.",
      "when": "Manhã e fim de tarde.",
      "steps": [
@@ -1847,7 +1847,7 @@
    },
    "tiktok": {
     "guia": {
-     "fmt": "Vídeo vertical 9:16.",
+     "fmt": "Vídeo vertical: 9:16 (1080 × 1920 px ou superior). Mantenha textos e elementos importantes dentro da área segura da interface.",
      "freq": "3 a 5 vídeos por semana.",
      "when": "19h–22h.",
      "steps": [
@@ -1880,7 +1880,7 @@
    },
    "dribbble": {
     "guia": {
-     "fmt": "Shot 4:3 (1600 × 1200), imagem ou vídeo de até 24 MB.",
+     "fmt": "Shot: 1600 × 1200 px (4:3) como canvas editorial da Central. O Dribbble exibe o conteúdo em até 1400 px de largura; 4:3 não é proporção obrigatória.",
      "freq": "1 a 2 shots por semana.",
      "when": "Ter a qui, de manhã.",
      "steps": [
@@ -1919,7 +1919,7 @@
    },
    "behance": {
     "guia": {
-     "fmt": "Capa 4:3 (imagem) e blocos com os vídeos do site em uso.",
+     "fmt": "Capa: mínimo 808 × 632 px. Imagens internas: 1400 px de largura e proporção livre; JPG/PNG em RGB, até 10 MB recomendado.",
      "freq": "1 projeto completo por mês.",
      "when": "Qualquer dia: o que conta é a capa e os campos de criação.",
      "steps": [
@@ -1960,7 +1960,7 @@
    },
    "galerias": {
     "guia": {
-     "fmt": "Link do site no ar e prints em alta. As galerias são em inglês.",
+     "fmt": "Não existe tamanho universal: confirme os requisitos da galeria de destino. Envie prints em alta resolução, preservando a proporção original.",
      "freq": "Envie cada site uma vez para cada galeria.",
      "when": "Quando o site estiver no domínio final.",
      "steps": [
@@ -2051,7 +2051,7 @@
   "redes": {
    "pinterest": {
     "guia": {
-     "fmt": "Vídeo ou imagem vertical 2:3 (1000 × 1500).",
+     "fmt": "Pin de imagem padrão: 2:3 (1000 × 1500 px), tamanho recomendado pelo Pinterest. Proporções mais altas podem ser cortadas no feed.",
      "freq": "1 Pin por dia, todo dia.",
      "when": "Noite (20h–23h) e fins de semana.",
      "steps": [
@@ -2095,7 +2095,7 @@
    },
    "instagram": {
     "guia": {
-     "fmt": "Reels 9:16 · Feed 4:5 (vídeo ou imagem) · Stories 9:16.",
+     "fmt": "Feed e carrossel: 4:5 (1080 × 1350 px), padrão da Central. Reels e Stories: 9:16 (1080 × 1920 px).",
      "freq": "2 a 3 posts no feed por semana, Stories todo dia.",
      "when": "Ter a qui, 11h–13h ou 19h–21h.",
      "steps": [
@@ -2151,7 +2151,7 @@
    },
    "facebook": {
     "guia": {
-     "fmt": "Vídeo ou imagem 4:5 (1080 × 1350).",
+     "fmt": "Feed: 4:5 (1080 × 1350 px). Reels e Stories: 9:16 (1080 × 1920 px). Para anúncios de Feed, a Meta recomenda 1440 × 1800 px.",
      "freq": "3 posts por semana.",
      "when": "Seg a sex, 9h–12h.",
      "steps": [
@@ -2180,7 +2180,7 @@
    },
    "linkedin": {
     "guia": {
-     "fmt": "Vídeo ou imagem 4:5.",
+     "fmt": "Post com imagem: 4:5 (1080 × 1350 px), padrão editorial da Central. O LinkedIn aceita proporções de 3:1 a 4:5 e recomenda 1080 px de largura. Para carrossel, revisar a prévia de cada página/documento.",
      "freq": "2 posts por semana.",
      "when": "Ter a qui, 8h–10h.",
      "steps": [
@@ -2214,7 +2214,7 @@
    },
    "threads": {
     "guia": {
-     "fmt": "Texto curto com 1 imagem 4:5.",
+     "fmt": "Imagem: 4:5 (1080 × 1350 px) como padrão editorial da Central, não como exigência do Threads. A plataforma aceita várias proporções; preserve o enquadramento original quando fizer sentido.",
      "freq": "1 post por dia.",
      "when": "Manhã e fim de tarde.",
      "steps": [
@@ -2246,7 +2246,7 @@
    },
    "tiktok": {
     "guia": {
-     "fmt": "Vídeo vertical 9:16.",
+     "fmt": "Vídeo vertical: 9:16 (1080 × 1920 px ou superior). Mantenha textos e elementos importantes dentro da área segura da interface.",
      "freq": "3 a 5 vídeos por semana.",
      "when": "19h–22h.",
      "steps": [
@@ -2279,7 +2279,7 @@
    },
    "dribbble": {
     "guia": {
-     "fmt": "Shot 4:3 (1600 × 1200), imagem ou vídeo de até 24 MB.",
+     "fmt": "Shot: 1600 × 1200 px (4:3) como canvas editorial da Central. O Dribbble exibe o conteúdo em até 1400 px de largura; 4:3 não é proporção obrigatória.",
      "freq": "1 a 2 shots por semana.",
      "when": "Ter a qui, de manhã.",
      "steps": [
@@ -2318,7 +2318,7 @@
    },
    "behance": {
     "guia": {
-     "fmt": "Capa 4:3 (imagem) e blocos com os vídeos do site em uso.",
+     "fmt": "Capa: mínimo 808 × 632 px. Imagens internas: 1400 px de largura e proporção livre; JPG/PNG em RGB, até 10 MB recomendado.",
      "freq": "1 projeto completo por mês.",
      "when": "Qualquer dia: o que conta é a capa e os campos de criação.",
      "steps": [
@@ -2359,7 +2359,7 @@
    },
    "galerias": {
     "guia": {
-     "fmt": "Link do site no ar e prints em alta. As galerias são em inglês.",
+     "fmt": "Não existe tamanho universal: confirme os requisitos da galeria de destino. Envie prints em alta resolução, preservando a proporção original.",
      "freq": "Envie cada site uma vez para cada galeria.",
      "when": "Quando o site estiver no domínio final.",
      "steps": [
@@ -2450,7 +2450,7 @@
   "redes": {
    "pinterest": {
     "guia": {
-     "fmt": "Vídeo ou imagem vertical 2:3 (1000 × 1500).",
+     "fmt": "Pin de imagem padrão: 2:3 (1000 × 1500 px), tamanho recomendado pelo Pinterest. Proporções mais altas podem ser cortadas no feed.",
      "freq": "1 Pin por dia, todo dia.",
      "when": "Noite (20h–23h) e fins de semana.",
      "steps": [
@@ -2494,7 +2494,7 @@
    },
    "instagram": {
     "guia": {
-     "fmt": "Reels 9:16 · Feed 4:5 (vídeo ou imagem) · Stories 9:16.",
+     "fmt": "Feed e carrossel: 4:5 (1080 × 1350 px), padrão da Central. Reels e Stories: 9:16 (1080 × 1920 px).",
      "freq": "2 a 3 posts no feed por semana, Stories todo dia.",
      "when": "Ter a qui, 11h–13h ou 19h–21h.",
      "steps": [
@@ -2550,7 +2550,7 @@
    },
    "facebook": {
     "guia": {
-     "fmt": "Vídeo ou imagem 4:5 (1080 × 1350).",
+     "fmt": "Feed: 4:5 (1080 × 1350 px). Reels e Stories: 9:16 (1080 × 1920 px). Para anúncios de Feed, a Meta recomenda 1440 × 1800 px.",
      "freq": "3 posts por semana.",
      "when": "Seg a sex, 9h–12h.",
      "steps": [
@@ -2579,7 +2579,7 @@
    },
    "linkedin": {
     "guia": {
-     "fmt": "Vídeo ou imagem 4:5.",
+     "fmt": "Post com imagem: 4:5 (1080 × 1350 px), padrão editorial da Central. O LinkedIn aceita proporções de 3:1 a 4:5 e recomenda 1080 px de largura. Para carrossel, revisar a prévia de cada página/documento.",
      "freq": "2 posts por semana.",
      "when": "Ter a qui, 8h–10h.",
      "steps": [
@@ -2613,7 +2613,7 @@
    },
    "threads": {
     "guia": {
-     "fmt": "Texto curto com 1 imagem 4:5.",
+     "fmt": "Imagem: 4:5 (1080 × 1350 px) como padrão editorial da Central, não como exigência do Threads. A plataforma aceita várias proporções; preserve o enquadramento original quando fizer sentido.",
      "freq": "1 post por dia.",
      "when": "Manhã e fim de tarde.",
      "steps": [
@@ -2645,7 +2645,7 @@
    },
    "tiktok": {
     "guia": {
-     "fmt": "Vídeo vertical 9:16.",
+     "fmt": "Vídeo vertical: 9:16 (1080 × 1920 px ou superior). Mantenha textos e elementos importantes dentro da área segura da interface.",
      "freq": "3 a 5 vídeos por semana.",
      "when": "19h–22h.",
      "steps": [
@@ -2678,7 +2678,7 @@
    },
    "dribbble": {
     "guia": {
-     "fmt": "Shot 4:3 (1600 × 1200), imagem ou vídeo de até 24 MB.",
+     "fmt": "Shot: 1600 × 1200 px (4:3) como canvas editorial da Central. O Dribbble exibe o conteúdo em até 1400 px de largura; 4:3 não é proporção obrigatória.",
      "freq": "1 a 2 shots por semana.",
      "when": "Ter a qui, de manhã.",
      "steps": [
@@ -2717,7 +2717,7 @@
    },
    "behance": {
     "guia": {
-     "fmt": "Capa 4:3 (imagem) e blocos com os vídeos do site em uso.",
+     "fmt": "Capa: mínimo 808 × 632 px. Imagens internas: 1400 px de largura e proporção livre; JPG/PNG em RGB, até 10 MB recomendado.",
      "freq": "1 projeto completo por mês.",
      "when": "Qualquer dia: o que conta é a capa e os campos de criação.",
      "steps": [
@@ -2758,7 +2758,7 @@
    },
    "galerias": {
     "guia": {
-     "fmt": "Link do site no ar e prints em alta. As galerias são em inglês.",
+     "fmt": "Não existe tamanho universal: confirme os requisitos da galeria de destino. Envie prints em alta resolução, preservando a proporção original.",
      "freq": "Envie cada site uma vez para cada galeria.",
      "when": "Quando o site estiver no domínio final.",
      "steps": [
@@ -2850,7 +2850,7 @@
   "redes": {
    "pinterest": {
     "guia": {
-     "fmt": "Imagem 2:3 e vídeo vertical.",
+     "fmt": "Pin de imagem padrão: 2:3 (1000 × 1500 px), tamanho recomendado pelo Pinterest. Proporções mais altas podem ser cortadas no feed.",
      "freq": "1 Pin por dia, todo dia.",
      "when": "Noite (20h–23h) e fins de semana.",
      "steps": [
@@ -2894,7 +2894,7 @@
    },
    "instagram": {
     "guia": {
-     "fmt": "Carrossel 4:5 (baixe o .zip) · Reels 9:16 · Stories 9:16.",
+     "fmt": "Feed e carrossel: 4:5 (1080 × 1350 px), padrão da Central. Reels e Stories: 9:16 (1080 × 1920 px).",
      "freq": "2 a 3 posts no feed por semana, Stories todo dia.",
      "when": "Ter a qui, 11h–13h ou 19h–21h.",
      "steps": [
@@ -2949,7 +2949,7 @@
    },
    "facebook": {
     "guia": {
-     "fmt": "Carrossel 4:5 ou vídeo vertical.",
+     "fmt": "Feed: 4:5 (1080 × 1350 px). Reels e Stories: 9:16 (1080 × 1920 px). Para anúncios de Feed, a Meta recomenda 1440 × 1800 px.",
      "freq": "3 posts por semana.",
      "when": "Seg a sex, 9h–12h.",
      "steps": [
@@ -2978,7 +2978,7 @@
    },
    "linkedin": {
     "guia": {
-     "fmt": "Carrossel (suba as imagens como documento ou várias fotos).",
+     "fmt": "Post com imagem: 4:5 (1080 × 1350 px), padrão editorial da Central. O LinkedIn aceita proporções de 3:1 a 4:5 e recomenda 1080 px de largura. Para carrossel, revisar a prévia de cada página/documento.",
      "freq": "2 posts por semana.",
      "when": "Ter a qui, 8h–10h.",
      "steps": [
@@ -3012,7 +3012,7 @@
    },
    "threads": {
     "guia": {
-     "fmt": "Texto curto com 1 imagem 4:5.",
+     "fmt": "Imagem: 4:5 (1080 × 1350 px) como padrão editorial da Central, não como exigência do Threads. A plataforma aceita várias proporções; preserve o enquadramento original quando fizer sentido.",
      "freq": "1 post por dia.",
      "when": "Manhã e fim de tarde.",
      "steps": [
@@ -3044,7 +3044,7 @@
    },
    "tiktok": {
     "guia": {
-     "fmt": "Vídeo vertical 9:16.",
+     "fmt": "Vídeo vertical: 9:16 (1080 × 1920 px ou superior). Mantenha textos e elementos importantes dentro da área segura da interface.",
      "freq": "3 a 5 vídeos por semana.",
      "when": "19h–22h.",
      "steps": [
@@ -3077,7 +3077,7 @@
    },
    "dribbble": {
     "guia": {
-     "fmt": "Shot 4:3 (1600 × 1200), imagem ou vídeo de até 24 MB.",
+     "fmt": "Shot: 1600 × 1200 px (4:3) como canvas editorial da Central. O Dribbble exibe o conteúdo em até 1400 px de largura; 4:3 não é proporção obrigatória.",
      "freq": "1 a 2 shots por semana.",
      "when": "Ter a qui, de manhã.",
      "steps": [
@@ -3115,7 +3115,7 @@
    },
    "behance": {
     "guia": {
-     "fmt": "Capa 4:3 (imagem), vídeo e as imagens do carrossel como blocos.",
+     "fmt": "Capa: mínimo 808 × 632 px. Imagens internas: 1400 px de largura e proporção livre; JPG/PNG em RGB, até 10 MB recomendado.",
      "freq": "1 projeto completo por mês.",
      "when": "Qualquer dia: o que conta é a capa e os campos de criação.",
      "steps": [
@@ -3209,7 +3209,7 @@
   "redes": {
    "pinterest": {
     "guia": {
-     "fmt": "Imagem 2:3 e vídeo vertical.",
+     "fmt": "Pin de imagem padrão: 2:3 (1000 × 1500 px), tamanho recomendado pelo Pinterest. Proporções mais altas podem ser cortadas no feed.",
      "freq": "1 Pin por dia, todo dia.",
      "when": "Noite (20h–23h) e fins de semana.",
      "steps": [
@@ -3253,7 +3253,7 @@
    },
    "instagram": {
     "guia": {
-     "fmt": "Carrossel 4:5 (baixe o .zip) · Reels 9:16 · Stories 9:16.",
+     "fmt": "Feed e carrossel: 4:5 (1080 × 1350 px), padrão da Central. Reels e Stories: 9:16 (1080 × 1920 px).",
      "freq": "2 a 3 posts no feed por semana, Stories todo dia.",
      "when": "Ter a qui, 11h–13h ou 19h–21h.",
      "steps": [
@@ -3308,7 +3308,7 @@
    },
    "facebook": {
     "guia": {
-     "fmt": "Carrossel 4:5 ou vídeo vertical.",
+     "fmt": "Feed: 4:5 (1080 × 1350 px). Reels e Stories: 9:16 (1080 × 1920 px). Para anúncios de Feed, a Meta recomenda 1440 × 1800 px.",
      "freq": "3 posts por semana.",
      "when": "Seg a sex, 9h–12h.",
      "steps": [
@@ -3337,7 +3337,7 @@
    },
    "linkedin": {
     "guia": {
-     "fmt": "Carrossel (suba as imagens como documento ou várias fotos).",
+     "fmt": "Post com imagem: 4:5 (1080 × 1350 px), padrão editorial da Central. O LinkedIn aceita proporções de 3:1 a 4:5 e recomenda 1080 px de largura. Para carrossel, revisar a prévia de cada página/documento.",
      "freq": "2 posts por semana.",
      "when": "Ter a qui, 8h–10h.",
      "steps": [
@@ -3371,7 +3371,7 @@
    },
    "threads": {
     "guia": {
-     "fmt": "Texto curto com 1 imagem 4:5.",
+     "fmt": "Imagem: 4:5 (1080 × 1350 px) como padrão editorial da Central, não como exigência do Threads. A plataforma aceita várias proporções; preserve o enquadramento original quando fizer sentido.",
      "freq": "1 post por dia.",
      "when": "Manhã e fim de tarde.",
      "steps": [
@@ -3403,7 +3403,7 @@
    },
    "tiktok": {
     "guia": {
-     "fmt": "Vídeo vertical 9:16.",
+     "fmt": "Vídeo vertical: 9:16 (1080 × 1920 px ou superior). Mantenha textos e elementos importantes dentro da área segura da interface.",
      "freq": "3 a 5 vídeos por semana.",
      "when": "19h–22h.",
      "steps": [
@@ -3436,7 +3436,7 @@
    },
    "dribbble": {
     "guia": {
-     "fmt": "Shot 4:3 (1600 × 1200), imagem ou vídeo de até 24 MB.",
+     "fmt": "Shot: 1600 × 1200 px (4:3) como canvas editorial da Central. O Dribbble exibe o conteúdo em até 1400 px de largura; 4:3 não é proporção obrigatória.",
      "freq": "1 a 2 shots por semana.",
      "when": "Ter a qui, de manhã.",
      "steps": [
@@ -3474,7 +3474,7 @@
    },
    "behance": {
     "guia": {
-     "fmt": "Capa 4:3 (imagem), vídeo e as imagens do carrossel como blocos.",
+     "fmt": "Capa: mínimo 808 × 632 px. Imagens internas: 1400 px de largura e proporção livre; JPG/PNG em RGB, até 10 MB recomendado.",
      "freq": "1 projeto completo por mês.",
      "when": "Qualquer dia: o que conta é a capa e os campos de criação.",
      "steps": [
@@ -3568,7 +3568,7 @@
   "redes": {
    "pinterest": {
     "guia": {
-     "fmt": "Imagem 2:3 e vídeo vertical.",
+     "fmt": "Pin de imagem padrão: 2:3 (1000 × 1500 px), tamanho recomendado pelo Pinterest. Proporções mais altas podem ser cortadas no feed.",
      "freq": "1 Pin por dia, todo dia.",
      "when": "Noite (20h–23h) e fins de semana.",
      "steps": [
@@ -3612,7 +3612,7 @@
    },
    "instagram": {
     "guia": {
-     "fmt": "Carrossel 4:5 (baixe o .zip) · Reels 9:16 · Stories 9:16.",
+     "fmt": "Feed e carrossel: 4:5 (1080 × 1350 px), padrão da Central. Reels e Stories: 9:16 (1080 × 1920 px).",
      "freq": "2 a 3 posts no feed por semana, Stories todo dia.",
      "when": "Ter a qui, 11h–13h ou 19h–21h.",
      "steps": [
@@ -3667,7 +3667,7 @@
    },
    "facebook": {
     "guia": {
-     "fmt": "Carrossel 4:5 ou vídeo vertical.",
+     "fmt": "Feed: 4:5 (1080 × 1350 px). Reels e Stories: 9:16 (1080 × 1920 px). Para anúncios de Feed, a Meta recomenda 1440 × 1800 px.",
      "freq": "3 posts por semana.",
      "when": "Seg a sex, 9h–12h.",
      "steps": [
@@ -3696,7 +3696,7 @@
    },
    "linkedin": {
     "guia": {
-     "fmt": "Carrossel (suba as imagens como documento ou várias fotos).",
+     "fmt": "Post com imagem: 4:5 (1080 × 1350 px), padrão editorial da Central. O LinkedIn aceita proporções de 3:1 a 4:5 e recomenda 1080 px de largura. Para carrossel, revisar a prévia de cada página/documento.",
      "freq": "2 posts por semana.",
      "when": "Ter a qui, 8h–10h.",
      "steps": [
@@ -3730,7 +3730,7 @@
    },
    "threads": {
     "guia": {
-     "fmt": "Texto curto com 1 imagem 4:5.",
+     "fmt": "Imagem: 4:5 (1080 × 1350 px) como padrão editorial da Central, não como exigência do Threads. A plataforma aceita várias proporções; preserve o enquadramento original quando fizer sentido.",
      "freq": "1 post por dia.",
      "when": "Manhã e fim de tarde.",
      "steps": [
@@ -3762,7 +3762,7 @@
    },
    "tiktok": {
     "guia": {
-     "fmt": "Vídeo vertical 9:16.",
+     "fmt": "Vídeo vertical: 9:16 (1080 × 1920 px ou superior). Mantenha textos e elementos importantes dentro da área segura da interface.",
      "freq": "3 a 5 vídeos por semana.",
      "when": "19h–22h.",
      "steps": [
@@ -3795,7 +3795,7 @@
    },
    "dribbble": {
     "guia": {
-     "fmt": "Shot 4:3 (1600 × 1200), imagem ou vídeo de até 24 MB.",
+     "fmt": "Shot: 1600 × 1200 px (4:3) como canvas editorial da Central. O Dribbble exibe o conteúdo em até 1400 px de largura; 4:3 não é proporção obrigatória.",
      "freq": "1 a 2 shots por semana.",
      "when": "Ter a qui, de manhã.",
      "steps": [
@@ -3833,7 +3833,7 @@
    },
    "behance": {
     "guia": {
-     "fmt": "Capa 4:3 (imagem), vídeo e as imagens do carrossel como blocos.",
+     "fmt": "Capa: mínimo 808 × 632 px. Imagens internas: 1400 px de largura e proporção livre; JPG/PNG em RGB, até 10 MB recomendado.",
      "freq": "1 projeto completo por mês.",
      "when": "Qualquer dia: o que conta é a capa e os campos de criação.",
      "steps": [
@@ -3927,7 +3927,7 @@
   "redes": {
    "pinterest": {
     "guia": {
-     "fmt": "Imagem 2:3 e vídeo vertical.",
+     "fmt": "Pin de imagem padrão: 2:3 (1000 × 1500 px), tamanho recomendado pelo Pinterest. Proporções mais altas podem ser cortadas no feed.",
      "freq": "1 Pin por dia, todo dia.",
      "when": "Noite (20h–23h) e fins de semana.",
      "steps": [
@@ -3971,7 +3971,7 @@
    },
    "instagram": {
     "guia": {
-     "fmt": "Carrossel 4:5 (baixe o .zip) · Reels 9:16 · Stories 9:16.",
+     "fmt": "Feed e carrossel: 4:5 (1080 × 1350 px), padrão da Central. Reels e Stories: 9:16 (1080 × 1920 px).",
      "freq": "2 a 3 posts no feed por semana, Stories todo dia.",
      "when": "Ter a qui, 11h–13h ou 19h–21h.",
      "steps": [
@@ -4026,7 +4026,7 @@
    },
    "facebook": {
     "guia": {
-     "fmt": "Carrossel 4:5 ou vídeo vertical.",
+     "fmt": "Feed: 4:5 (1080 × 1350 px). Reels e Stories: 9:16 (1080 × 1920 px). Para anúncios de Feed, a Meta recomenda 1440 × 1800 px.",
      "freq": "3 posts por semana.",
      "when": "Seg a sex, 9h–12h.",
      "steps": [
@@ -4055,7 +4055,7 @@
    },
    "linkedin": {
     "guia": {
-     "fmt": "Carrossel (suba as imagens como documento ou várias fotos).",
+     "fmt": "Post com imagem: 4:5 (1080 × 1350 px), padrão editorial da Central. O LinkedIn aceita proporções de 3:1 a 4:5 e recomenda 1080 px de largura. Para carrossel, revisar a prévia de cada página/documento.",
      "freq": "2 posts por semana.",
      "when": "Ter a qui, 8h–10h.",
      "steps": [
@@ -4089,7 +4089,7 @@
    },
    "threads": {
     "guia": {
-     "fmt": "Texto curto com 1 imagem 4:5.",
+     "fmt": "Imagem: 4:5 (1080 × 1350 px) como padrão editorial da Central, não como exigência do Threads. A plataforma aceita várias proporções; preserve o enquadramento original quando fizer sentido.",
      "freq": "1 post por dia.",
      "when": "Manhã e fim de tarde.",
      "steps": [
@@ -4121,7 +4121,7 @@
    },
    "tiktok": {
     "guia": {
-     "fmt": "Vídeo vertical 9:16.",
+     "fmt": "Vídeo vertical: 9:16 (1080 × 1920 px ou superior). Mantenha textos e elementos importantes dentro da área segura da interface.",
      "freq": "3 a 5 vídeos por semana.",
      "when": "19h–22h.",
      "steps": [
@@ -4154,7 +4154,7 @@
    },
    "dribbble": {
     "guia": {
-     "fmt": "Shot 4:3 (1600 × 1200), imagem ou vídeo de até 24 MB.",
+     "fmt": "Shot: 1600 × 1200 px (4:3) como canvas editorial da Central. O Dribbble exibe o conteúdo em até 1400 px de largura; 4:3 não é proporção obrigatória.",
      "freq": "1 a 2 shots por semana.",
      "when": "Ter a qui, de manhã.",
      "steps": [
@@ -4192,7 +4192,7 @@
    },
    "behance": {
     "guia": {
-     "fmt": "Capa 4:3 (imagem), vídeo e as imagens do carrossel como blocos.",
+     "fmt": "Capa: mínimo 808 × 632 px. Imagens internas: 1400 px de largura e proporção livre; JPG/PNG em RGB, até 10 MB recomendado.",
      "freq": "1 projeto completo por mês.",
      "when": "Qualquer dia: o que conta é a capa e os campos de criação.",
      "steps": [
@@ -4286,7 +4286,7 @@
   "redes": {
    "pinterest": {
     "guia": {
-     "fmt": "Imagem 2:3 e vídeo vertical.",
+     "fmt": "Pin de imagem padrão: 2:3 (1000 × 1500 px), tamanho recomendado pelo Pinterest. Proporções mais altas podem ser cortadas no feed.",
      "freq": "1 Pin por dia, todo dia.",
      "when": "Noite (20h–23h) e fins de semana.",
      "steps": [
@@ -4330,7 +4330,7 @@
    },
    "instagram": {
     "guia": {
-     "fmt": "Carrossel 4:5 (baixe o .zip) · Reels 9:16 · Stories 9:16.",
+     "fmt": "Feed e carrossel: 4:5 (1080 × 1350 px), padrão da Central. Reels e Stories: 9:16 (1080 × 1920 px).",
      "freq": "2 a 3 posts no feed por semana, Stories todo dia.",
      "when": "Ter a qui, 11h–13h ou 19h–21h.",
      "steps": [
@@ -4385,7 +4385,7 @@
    },
    "facebook": {
     "guia": {
-     "fmt": "Carrossel 4:5 ou vídeo vertical.",
+     "fmt": "Feed: 4:5 (1080 × 1350 px). Reels e Stories: 9:16 (1080 × 1920 px). Para anúncios de Feed, a Meta recomenda 1440 × 1800 px.",
      "freq": "3 posts por semana.",
      "when": "Seg a sex, 9h–12h.",
      "steps": [
@@ -4414,7 +4414,7 @@
    },
    "linkedin": {
     "guia": {
-     "fmt": "Carrossel (suba as imagens como documento ou várias fotos).",
+     "fmt": "Post com imagem: 4:5 (1080 × 1350 px), padrão editorial da Central. O LinkedIn aceita proporções de 3:1 a 4:5 e recomenda 1080 px de largura. Para carrossel, revisar a prévia de cada página/documento.",
      "freq": "2 posts por semana.",
      "when": "Ter a qui, 8h–10h.",
      "steps": [
@@ -4448,7 +4448,7 @@
    },
    "threads": {
     "guia": {
-     "fmt": "Texto curto com 1 imagem 4:5.",
+     "fmt": "Imagem: 4:5 (1080 × 1350 px) como padrão editorial da Central, não como exigência do Threads. A plataforma aceita várias proporções; preserve o enquadramento original quando fizer sentido.",
      "freq": "1 post por dia.",
      "when": "Manhã e fim de tarde.",
      "steps": [
@@ -4480,7 +4480,7 @@
    },
    "tiktok": {
     "guia": {
-     "fmt": "Vídeo vertical 9:16.",
+     "fmt": "Vídeo vertical: 9:16 (1080 × 1920 px ou superior). Mantenha textos e elementos importantes dentro da área segura da interface.",
      "freq": "3 a 5 vídeos por semana.",
      "when": "19h–22h.",
      "steps": [
@@ -4513,7 +4513,7 @@
    },
    "dribbble": {
     "guia": {
-     "fmt": "Shot 4:3 (1600 × 1200), imagem ou vídeo de até 24 MB.",
+     "fmt": "Shot: 1600 × 1200 px (4:3) como canvas editorial da Central. O Dribbble exibe o conteúdo em até 1400 px de largura; 4:3 não é proporção obrigatória.",
      "freq": "1 a 2 shots por semana.",
      "when": "Ter a qui, de manhã.",
      "steps": [
@@ -4551,7 +4551,7 @@
    },
    "behance": {
     "guia": {
-     "fmt": "Capa 4:3 (imagem), vídeo e as imagens do carrossel como blocos.",
+     "fmt": "Capa: mínimo 808 × 632 px. Imagens internas: 1400 px de largura e proporção livre; JPG/PNG em RGB, até 10 MB recomendado.",
      "freq": "1 projeto completo por mês.",
      "when": "Qualquer dia: o que conta é a capa e os campos de criação.",
      "steps": [
@@ -4645,7 +4645,7 @@
   "redes": {
    "pinterest": {
     "guia": {
-     "fmt": "Imagem 2:3 e vídeo vertical.",
+     "fmt": "Pin de imagem padrão: 2:3 (1000 × 1500 px), tamanho recomendado pelo Pinterest. Proporções mais altas podem ser cortadas no feed.",
      "freq": "1 Pin por dia, todo dia.",
      "when": "Noite (20h–23h) e fins de semana.",
      "steps": [
@@ -4689,7 +4689,7 @@
    },
    "instagram": {
     "guia": {
-     "fmt": "Carrossel 4:5 (baixe o .zip) · Reels 9:16 · Stories 9:16.",
+     "fmt": "Feed e carrossel: 4:5 (1080 × 1350 px), padrão da Central. Reels e Stories: 9:16 (1080 × 1920 px).",
      "freq": "2 a 3 posts no feed por semana, Stories todo dia.",
      "when": "Ter a qui, 11h–13h ou 19h–21h.",
      "steps": [
@@ -4744,7 +4744,7 @@
    },
    "facebook": {
     "guia": {
-     "fmt": "Carrossel 4:5 ou vídeo vertical.",
+     "fmt": "Feed: 4:5 (1080 × 1350 px). Reels e Stories: 9:16 (1080 × 1920 px). Para anúncios de Feed, a Meta recomenda 1440 × 1800 px.",
      "freq": "3 posts por semana.",
      "when": "Seg a sex, 9h–12h.",
      "steps": [
@@ -4773,7 +4773,7 @@
    },
    "linkedin": {
     "guia": {
-     "fmt": "Carrossel (suba as imagens como documento ou várias fotos).",
+     "fmt": "Post com imagem: 4:5 (1080 × 1350 px), padrão editorial da Central. O LinkedIn aceita proporções de 3:1 a 4:5 e recomenda 1080 px de largura. Para carrossel, revisar a prévia de cada página/documento.",
      "freq": "2 posts por semana.",
      "when": "Ter a qui, 8h–10h.",
      "steps": [
@@ -4807,7 +4807,7 @@
    },
    "threads": {
     "guia": {
-     "fmt": "Texto curto com 1 imagem 4:5.",
+     "fmt": "Imagem: 4:5 (1080 × 1350 px) como padrão editorial da Central, não como exigência do Threads. A plataforma aceita várias proporções; preserve o enquadramento original quando fizer sentido.",
      "freq": "1 post por dia.",
      "when": "Manhã e fim de tarde.",
      "steps": [
@@ -4839,7 +4839,7 @@
    },
    "tiktok": {
     "guia": {
-     "fmt": "Vídeo vertical 9:16.",
+     "fmt": "Vídeo vertical: 9:16 (1080 × 1920 px ou superior). Mantenha textos e elementos importantes dentro da área segura da interface.",
      "freq": "3 a 5 vídeos por semana.",
      "when": "19h–22h.",
      "steps": [
@@ -4872,7 +4872,7 @@
    },
    "dribbble": {
     "guia": {
-     "fmt": "Shot 4:3 (1600 × 1200), imagem ou vídeo de até 24 MB.",
+     "fmt": "Shot: 1600 × 1200 px (4:3) como canvas editorial da Central. O Dribbble exibe o conteúdo em até 1400 px de largura; 4:3 não é proporção obrigatória.",
      "freq": "1 a 2 shots por semana.",
      "when": "Ter a qui, de manhã.",
      "steps": [
@@ -4910,7 +4910,7 @@
    },
    "behance": {
     "guia": {
-     "fmt": "Capa 4:3 (imagem), vídeo e as imagens do carrossel como blocos.",
+     "fmt": "Capa: mínimo 808 × 632 px. Imagens internas: 1400 px de largura e proporção livre; JPG/PNG em RGB, até 10 MB recomendado.",
      "freq": "1 projeto completo por mês.",
      "when": "Qualquer dia: o que conta é a capa e os campos de criação.",
      "steps": [
@@ -5004,7 +5004,7 @@
   "redes": {
    "pinterest": {
     "guia": {
-     "fmt": "Imagem 2:3 e vídeo vertical.",
+     "fmt": "Pin de imagem padrão: 2:3 (1000 × 1500 px), tamanho recomendado pelo Pinterest. Proporções mais altas podem ser cortadas no feed.",
      "freq": "1 Pin por dia, todo dia.",
      "when": "Noite (20h–23h) e fins de semana.",
      "steps": [
@@ -5048,7 +5048,7 @@
    },
    "instagram": {
     "guia": {
-     "fmt": "Carrossel 4:5 (baixe o .zip) · Reels 9:16 · Stories 9:16.",
+     "fmt": "Feed e carrossel: 4:5 (1080 × 1350 px), padrão da Central. Reels e Stories: 9:16 (1080 × 1920 px).",
      "freq": "2 a 3 posts no feed por semana, Stories todo dia.",
      "when": "Ter a qui, 11h–13h ou 19h–21h.",
      "steps": [
@@ -5103,7 +5103,7 @@
    },
    "facebook": {
     "guia": {
-     "fmt": "Carrossel 4:5 ou vídeo vertical.",
+     "fmt": "Feed: 4:5 (1080 × 1350 px). Reels e Stories: 9:16 (1080 × 1920 px). Para anúncios de Feed, a Meta recomenda 1440 × 1800 px.",
      "freq": "3 posts por semana.",
      "when": "Seg a sex, 9h–12h.",
      "steps": [
@@ -5132,7 +5132,7 @@
    },
    "linkedin": {
     "guia": {
-     "fmt": "Carrossel (suba as imagens como documento ou várias fotos).",
+     "fmt": "Post com imagem: 4:5 (1080 × 1350 px), padrão editorial da Central. O LinkedIn aceita proporções de 3:1 a 4:5 e recomenda 1080 px de largura. Para carrossel, revisar a prévia de cada página/documento.",
      "freq": "2 posts por semana.",
      "when": "Ter a qui, 8h–10h.",
      "steps": [
@@ -5166,7 +5166,7 @@
    },
    "threads": {
     "guia": {
-     "fmt": "Texto curto com 1 imagem 4:5.",
+     "fmt": "Imagem: 4:5 (1080 × 1350 px) como padrão editorial da Central, não como exigência do Threads. A plataforma aceita várias proporções; preserve o enquadramento original quando fizer sentido.",
      "freq": "1 post por dia.",
      "when": "Manhã e fim de tarde.",
      "steps": [
@@ -5198,7 +5198,7 @@
    },
    "tiktok": {
     "guia": {
-     "fmt": "Vídeo vertical 9:16.",
+     "fmt": "Vídeo vertical: 9:16 (1080 × 1920 px ou superior). Mantenha textos e elementos importantes dentro da área segura da interface.",
      "freq": "3 a 5 vídeos por semana.",
      "when": "19h–22h.",
      "steps": [
@@ -5231,7 +5231,7 @@
    },
    "dribbble": {
     "guia": {
-     "fmt": "Shot 4:3 (1600 × 1200), imagem ou vídeo de até 24 MB.",
+     "fmt": "Shot: 1600 × 1200 px (4:3) como canvas editorial da Central. O Dribbble exibe o conteúdo em até 1400 px de largura; 4:3 não é proporção obrigatória.",
      "freq": "1 a 2 shots por semana.",
      "when": "Ter a qui, de manhã.",
      "steps": [
@@ -5269,7 +5269,7 @@
    },
    "behance": {
     "guia": {
-     "fmt": "Capa 4:3 (imagem), vídeo e as imagens do carrossel como blocos.",
+     "fmt": "Capa: mínimo 808 × 632 px. Imagens internas: 1400 px de largura e proporção livre; JPG/PNG em RGB, até 10 MB recomendado.",
      "freq": "1 projeto completo por mês.",
      "when": "Qualquer dia: o que conta é a capa e os campos de criação.",
      "steps": [
@@ -5363,7 +5363,7 @@
   "redes": {
    "pinterest": {
     "guia": {
-     "fmt": "Imagem 2:3 e vídeo vertical.",
+     "fmt": "Pin de imagem padrão: 2:3 (1000 × 1500 px), tamanho recomendado pelo Pinterest. Proporções mais altas podem ser cortadas no feed.",
      "freq": "1 Pin por dia, todo dia.",
      "when": "Noite (20h–23h) e fins de semana.",
      "steps": [
@@ -5407,7 +5407,7 @@
    },
    "instagram": {
     "guia": {
-     "fmt": "Carrossel 4:5 (baixe o .zip) · Reels 9:16 · Stories 9:16.",
+     "fmt": "Feed e carrossel: 4:5 (1080 × 1350 px), padrão da Central. Reels e Stories: 9:16 (1080 × 1920 px).",
      "freq": "2 a 3 posts no feed por semana, Stories todo dia.",
      "when": "Ter a qui, 11h–13h ou 19h–21h.",
      "steps": [
@@ -5462,7 +5462,7 @@
    },
    "facebook": {
     "guia": {
-     "fmt": "Carrossel 4:5 ou vídeo vertical.",
+     "fmt": "Feed: 4:5 (1080 × 1350 px). Reels e Stories: 9:16 (1080 × 1920 px). Para anúncios de Feed, a Meta recomenda 1440 × 1800 px.",
      "freq": "3 posts por semana.",
      "when": "Seg a sex, 9h–12h.",
      "steps": [
@@ -5491,7 +5491,7 @@
    },
    "linkedin": {
     "guia": {
-     "fmt": "Carrossel (suba as imagens como documento ou várias fotos).",
+     "fmt": "Post com imagem: 4:5 (1080 × 1350 px), padrão editorial da Central. O LinkedIn aceita proporções de 3:1 a 4:5 e recomenda 1080 px de largura. Para carrossel, revisar a prévia de cada página/documento.",
      "freq": "2 posts por semana.",
      "when": "Ter a qui, 8h–10h.",
      "steps": [
@@ -5525,7 +5525,7 @@
    },
    "threads": {
     "guia": {
-     "fmt": "Texto curto com 1 imagem 4:5.",
+     "fmt": "Imagem: 4:5 (1080 × 1350 px) como padrão editorial da Central, não como exigência do Threads. A plataforma aceita várias proporções; preserve o enquadramento original quando fizer sentido.",
      "freq": "1 post por dia.",
      "when": "Manhã e fim de tarde.",
      "steps": [
@@ -5557,7 +5557,7 @@
    },
    "tiktok": {
     "guia": {
-     "fmt": "Vídeo vertical 9:16.",
+     "fmt": "Vídeo vertical: 9:16 (1080 × 1920 px ou superior). Mantenha textos e elementos importantes dentro da área segura da interface.",
      "freq": "3 a 5 vídeos por semana.",
      "when": "19h–22h.",
      "steps": [
@@ -5590,7 +5590,7 @@
    },
    "dribbble": {
     "guia": {
-     "fmt": "Shot 4:3 (1600 × 1200), imagem ou vídeo de até 24 MB.",
+     "fmt": "Shot: 1600 × 1200 px (4:3) como canvas editorial da Central. O Dribbble exibe o conteúdo em até 1400 px de largura; 4:3 não é proporção obrigatória.",
      "freq": "1 a 2 shots por semana.",
      "when": "Ter a qui, de manhã.",
      "steps": [
@@ -5628,7 +5628,7 @@
    },
    "behance": {
     "guia": {
-     "fmt": "Capa 4:3 (imagem), vídeo e as imagens do carrossel como blocos.",
+     "fmt": "Capa: mínimo 808 × 632 px. Imagens internas: 1400 px de largura e proporção livre; JPG/PNG em RGB, até 10 MB recomendado.",
      "freq": "1 projeto completo por mês.",
      "when": "Qualquer dia: o que conta é a capa e os campos de criação.",
      "steps": [
@@ -5722,7 +5722,7 @@
   "redes": {
    "pinterest": {
     "guia": {
-     "fmt": "Imagem 2:3 e vídeo vertical.",
+     "fmt": "Pin de imagem padrão: 2:3 (1000 × 1500 px), tamanho recomendado pelo Pinterest. Proporções mais altas podem ser cortadas no feed.",
      "freq": "1 Pin por dia, todo dia.",
      "when": "Noite (20h–23h) e fins de semana.",
      "steps": [
@@ -5766,7 +5766,7 @@
    },
    "instagram": {
     "guia": {
-     "fmt": "Carrossel 4:5 (baixe o .zip) · Reels 9:16 · Stories 9:16.",
+     "fmt": "Feed e carrossel: 4:5 (1080 × 1350 px), padrão da Central. Reels e Stories: 9:16 (1080 × 1920 px).",
      "freq": "2 a 3 posts no feed por semana, Stories todo dia.",
      "when": "Ter a qui, 11h–13h ou 19h–21h.",
      "steps": [
@@ -5821,7 +5821,7 @@
    },
    "facebook": {
     "guia": {
-     "fmt": "Carrossel 4:5 ou vídeo vertical.",
+     "fmt": "Feed: 4:5 (1080 × 1350 px). Reels e Stories: 9:16 (1080 × 1920 px). Para anúncios de Feed, a Meta recomenda 1440 × 1800 px.",
      "freq": "3 posts por semana.",
      "when": "Seg a sex, 9h–12h.",
      "steps": [
@@ -5850,7 +5850,7 @@
    },
    "linkedin": {
     "guia": {
-     "fmt": "Carrossel (suba as imagens como documento ou várias fotos).",
+     "fmt": "Post com imagem: 4:5 (1080 × 1350 px), padrão editorial da Central. O LinkedIn aceita proporções de 3:1 a 4:5 e recomenda 1080 px de largura. Para carrossel, revisar a prévia de cada página/documento.",
      "freq": "2 posts por semana.",
      "when": "Ter a qui, 8h–10h.",
      "steps": [
@@ -5884,7 +5884,7 @@
    },
    "threads": {
     "guia": {
-     "fmt": "Texto curto com 1 imagem 4:5.",
+     "fmt": "Imagem: 4:5 (1080 × 1350 px) como padrão editorial da Central, não como exigência do Threads. A plataforma aceita várias proporções; preserve o enquadramento original quando fizer sentido.",
      "freq": "1 post por dia.",
      "when": "Manhã e fim de tarde.",
      "steps": [
@@ -5916,7 +5916,7 @@
    },
    "tiktok": {
     "guia": {
-     "fmt": "Vídeo vertical 9:16.",
+     "fmt": "Vídeo vertical: 9:16 (1080 × 1920 px ou superior). Mantenha textos e elementos importantes dentro da área segura da interface.",
      "freq": "3 a 5 vídeos por semana.",
      "when": "19h–22h.",
      "steps": [
@@ -5949,7 +5949,7 @@
    },
    "dribbble": {
     "guia": {
-     "fmt": "Shot 4:3 (1600 × 1200), imagem ou vídeo de até 24 MB.",
+     "fmt": "Shot: 1600 × 1200 px (4:3) como canvas editorial da Central. O Dribbble exibe o conteúdo em até 1400 px de largura; 4:3 não é proporção obrigatória.",
      "freq": "1 a 2 shots por semana.",
      "when": "Ter a qui, de manhã.",
      "steps": [
@@ -5987,7 +5987,7 @@
    },
    "behance": {
     "guia": {
-     "fmt": "Capa 4:3 (imagem), vídeo e as imagens do carrossel como blocos.",
+     "fmt": "Capa: mínimo 808 × 632 px. Imagens internas: 1400 px de largura e proporção livre; JPG/PNG em RGB, até 10 MB recomendado.",
      "freq": "1 projeto completo por mês.",
      "when": "Qualquer dia: o que conta é a capa e os campos de criação.",
      "steps": [

@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Acervo de vídeos | Central de postagens | Studio Alanne Dias</title><style>
+:root{--ink:#111;--muted:#6f6d6a;--paper:#faf9f7;--line:#e6e4e0;--soft:#f0eee9}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 "Helvetica Neue",Helvetica,Arial,sans-serif}main{max-width:1280px;margin:auto;padding:72px 48px 80px}
+header{margin-bottom:48px;padding-bottom:36px;border-bottom:1px solid var(--line)}
+.eyebrow,.muted{color:var(--muted);font-size:12px}
+.eyebrow{font-size:11px;letter-spacing:.14em;text-transform:uppercase}
+h1{font-size:clamp(44px,6vw,76px);font-weight:500;letter-spacing:-.05em;line-height:1.02;margin:10px 0 14px}
+h2{font-size:21px;line-height:1.25;margin:8px 0;font-weight:500;letter-spacing:-.02em}
+p{margin:0 0 12px}
+a{color:inherit}a:focus-visible{outline:2px solid #555;outline-offset:3px}
+.sim-link{display:inline-block;margin-top:12px;padding:12px 18px;background:var(--ink);color:#fff;text-decoration:none;border-radius:2px;font-size:13px;letter-spacing:.02em}
+.sim-link:hover{background:#333}.sim-link.secondary{background:transparent;color:var(--ink);border:1px solid var(--ink)}.sim-link.secondary:hover{background:var(--soft)}
+.summary{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:24px;margin:32px 0 40px;padding-bottom:32px;border-bottom:1px solid var(--line)}
+.summary strong{display:block;font-size:clamp(40px,5vw,56px);font-weight:500;letter-spacing:-.04em;line-height:1}
+.tools{display:flex;gap:12px;flex-wrap:wrap;margin:0 0 24px}
+.tools input,.tools select{padding:12px 14px;border:1px solid var(--line);background:#fff;font:inherit;font-size:14px;border-radius:2px}
+.tools input{flex:1;min-width:220px}
+.badge{display:inline-block;padding:5px 10px;background:var(--ink);color:#fff;font-size:11px;letter-spacing:.08em;text-transform:uppercase;border-radius:2px}
+.badge.mov{background:#fff;color:var(--ink);border:1px solid var(--ink)}
+.lista{display:flex;flex-direction:column}
+.item{display:grid;grid-template-columns:1fr auto;gap:4px 24px;padding:20px 0;border-bottom:1px solid var(--line)}
+.item .nome{font-weight:500;word-break:break-all}
+.item .meta{font-size:13px;color:var(--muted)}
+.item .acao{text-align:right;white-space:nowrap}
+.item .acao a{font-size:13px}
+.obs{margin-top:6px;padding:10px 12px;background:var(--soft);font-size:13px}
+.obs strong{font-weight:600}
+.notas{margin-top:56px;padding-top:32px;border-top:1px solid var(--line)}
+.notas ul{margin:0;padding-left:20px}.notas li{margin-bottom:10px}
+footer{margin-top:64px;padding-top:24px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}
+.hidden{display:none}
+@media(max-width:600px){main{padding:36px 20px 48px}.item{grid-template-columns:1fr}.item .acao{text-align:left}}
+</style></head><body><main><header><p class="muted">Studio Alanne Dias / Minidot</p><h1>Acervo de vídeos</h1><p>Os arquivos ficam no Google Drive; a Central só aponta para eles. Formato de destino: Reels e TikTok, vertical 9:16. Nada aqui foi publicado.</p><a class="sim-link" href="index.html">Voltar à Central</a> <a class="sim-link secondary" href="https://drive.google.com/drive/folders/1aiZOzVss_y6k4gellvbD96NiatBbIsbq" target="_blank" rel="noopener noreferrer">Abrir pasta no Drive</a></header>
+<section class="summary" id="resumo"><div><strong id="total">—</strong><p class="muted">vídeos no acervo</p></div><div><strong id="tam">—</strong><p class="muted">tamanho total</p></div><div><strong id="mov">—</strong><p class="muted">arquivos .mov</p></div><div><strong id="mp4">—</strong><p class="muted">arquivos mp4</p></div></section>
+<section><h2>Buscar</h2><div class="tools"><input id="busca" placeholder="Buscar por nome do vídeo" aria-label="Buscar por nome do vídeo"><select id="filtro-tipo" aria-label="Filtrar por tipo"><option value="">Todos os tipos</option><option value="mov">.mov</option><option value="mp4">mp4</option></select><select id="filtro-aviso" aria-label="Filtrar por aviso"><option value="">Todos</option><option value="aviso">Somente com aviso de verificação</option></select></div><p class="muted" id="contagem">Carregando acervo...</p><div class="lista" id="lista"></div></section>
+<section class="notas"><h2>Antes de usar</h2><ul id="notas-lista"></ul><p class="muted" id="amostra"></p></section>
+<footer class="muted"><p id="fonte"></p><p>Nenhuma publicação automática. Vídeos aguardando revisão e curadoria; nenhum vai para Reels ou TikTok sem aprovação.</p></footer></main>
+<script>
+const fmtData=s=>{const d=new Date(s);return isNaN(d)?s:d.toLocaleDateString('pt-BR')};
+const fmtMB=v=>v>=1?v.toFixed(2).replace('.',',')+' MB':Math.round(v*1024)+' KB';
+let todos=[];
+function render(){
+  const q=(document.getElementById('busca').value||'').toLowerCase();
+  const tipo=document.getElementById('filtro-tipo').value;
+  const aviso=document.getElementById('filtro-aviso').value;
+  const lista=document.getElementById('lista');lista.replaceChildren();
+  let n=0;
+  for(const v of todos){
+    if(q&&!v.nome.toLowerCase().includes(q))continue;
+    if(tipo&&v.tipo!==tipo)continue;
+    if(aviso==='aviso'&&!v.observacao)continue;
+    n++;
+    const item=document.createElement('article');item.className='item';
+    const left=document.createElement('div');
+    const nome=document.createElement('p');nome.className='nome';nome.textContent=v.nome;left.append(nome);
+    const meta=document.createElement('p');meta.className='meta';meta.textContent=v.tipo.toUpperCase()+' · '+fmtMB(v.tamanho_mb)+' · '+fmtData(v.data_modificacao)+' · '+v.formato+' · Aguardando revisão';left.append(meta);
+    if(v.observacao){const obs=document.createElement('p');obs.className='obs';const s=document.createElement('strong');s.textContent='Verificar conteúdo antes de usar para Reels. ';obs.append(s);obs.append(document.createTextNode(v.observacao));left.append(obs);}
+    item.append(left);
+    const acao=document.createElement('div');acao.className='acao';
+    const a=document.createElement('a');a.href=v.link_drive;a.target='_blank';a.rel='noopener noreferrer';a.textContent='Abrir no Drive';acao.append(a);
+    item.append(acao);
+    lista.append(item);
+  }
+  document.getElementById('contagem').textContent=n===todos.length?('Mostrando '+n+' vídeos.'):(n+' de '+todos.length+' vídeos.');
+}
+async function init(){
+  let dados;
+  try{
+    const r=await fetch('dados/acervo-videos.json',{cache:'no-cache'});
+    if(!r.ok)throw new Error('json');
+    dados=await r.json();
+  }catch(e){
+    document.getElementById('contagem').textContent='Não foi possível carregar dados/acervo-videos.json. Abra a página por um servidor web.';
+    return;
+  }
+  const res=dados.resumo;
+  document.getElementById('total').textContent=res.total_videos;
+  document.getElementById('tam').textContent=String(res.tamanho_total_mb).replace('.',',')+' MB';
+  document.getElementById('mov').textContent=res.mov;
+  document.getElementById('mp4').textContent=res.mp4;
+  todos=dados.videos;
+  const notas=document.getElementById('notas-lista');
+  for(const o of dados.observacoes){const li=document.createElement('li');li.textContent=o;notas.append(li);}
+  document.getElementById('amostra').textContent='Amostra medida: '+dados.amostra_medida.resultado+' '+dados.amostra_medida.aviso;
+  document.getElementById('fonte').textContent='Fonte: '+res.fonte+'.';
+  document.getElementById('busca').addEventListener('input',render);
+  document.getElementById('filtro-tipo').addEventListener('change',render);
+  document.getElementById('filtro-aviso').addEventListener('change',render);
+  render();
+}
+init();
+</script></body></html>

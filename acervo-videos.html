@@ -26,12 +26,21 @@ a{color:inherit}a:focus-visible{outline:2px solid #555;outline-offset:3px}
 .item .acao a{font-size:13px}
 .obs{margin-top:6px;padding:10px 12px;background:var(--soft);font-size:13px}
 .obs strong{font-weight:600}
+.legenda{margin-top:12px;padding:14px;background:#fff;border:1px solid var(--line);border-radius:2px}
+.legenda .legenda-titulo{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.legenda .legenda-texto{white-space:pre-wrap;font-size:14px;margin-bottom:10px}
+.legenda-controles{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.legenda-controles select{padding:8px 10px;border:1px solid var(--line);background:#fff;font:inherit;font-size:13px;border-radius:2px}
+.btn{padding:8px 14px;background:var(--ink);color:#fff;border:1px solid var(--ink);font:inherit;font-size:13px;border-radius:2px;cursor:pointer}
+.btn.secundario{background:transparent;color:var(--ink)}
+.btn.ativo{background:var(--ink);color:#fff}
+.legenda .aviso-legenda{font-size:12px;color:var(--muted);margin-top:8px}
 .notas{margin-top:56px;padding-top:32px;border-top:1px solid var(--line)}
 .notas ul{margin:0;padding-left:20px}.notas li{margin-bottom:10px}
 footer{margin-top:64px;padding-top:24px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}
 .hidden{display:none}
 @media(max-width:600px){main{padding:36px 20px 48px}.item{grid-template-columns:1fr}.item .acao{text-align:left}}
-</style></head><body><main><header><p class="muted">Studio Alanne Dias / Minidot</p><h1>Acervo de vídeos</h1><p>Os arquivos ficam no Google Drive; a Central só aponta para eles. Formato de destino: Reels e TikTok, vertical 9:16. Nada aqui foi publicado.</p><a class="sim-link" href="index.html">Voltar à Central</a> <a class="sim-link secondary" href="https://drive.google.com/drive/folders/1aiZOzVss_y6k4gellvbD96NiatBbIsbq" target="_blank" rel="noopener noreferrer">Abrir pasta no Drive</a></header>
+</style></head><body><main><header><p class="muted">Studio Alanne Dias / Minidot</p><h1>Acervo de vídeos</h1><p>Os arquivos ficam no Google Drive; a Central só aponta para eles. Formato de destino: Reels e TikTok, vertical 9:16. Nada aqui foi publicado. Cada vídeo traz uma sugestão de legenda com intenção de venda, aguardando revisão — o conteúdo exato de cada vídeo ainda não foi assistido, então a legenda final deve ser ajustada após ver o vídeo.</p><a class="sim-link" href="index.html">Voltar à Central</a> <a class="sim-link secondary" href="https://drive.google.com/drive/folders/1aiZOzVss_y6k4gellvbD96NiatBbIsbq" target="_blank" rel="noopener noreferrer">Abrir pasta no Drive</a></header>
 <section class="summary" id="resumo"><div><strong id="total">—</strong><p class="muted">vídeos no acervo</p></div><div><strong id="tam">—</strong><p class="muted">tamanho total</p></div><div><strong id="mov">—</strong><p class="muted">arquivos .mov</p></div><div><strong id="mp4">—</strong><p class="muted">arquivos mp4</p></div></section>
 <section><h2>Buscar</h2><div class="tools"><input id="busca" placeholder="Buscar por nome do vídeo" aria-label="Buscar por nome do vídeo"><select id="filtro-tipo" aria-label="Filtrar por tipo"><option value="">Todos os tipos</option><option value="mov">.mov</option><option value="mp4">mp4</option></select><select id="filtro-aviso" aria-label="Filtrar por aviso"><option value="">Todos</option><option value="aviso">Somente com aviso de verificação</option></select></div><p class="muted" id="contagem">Carregando acervo...</p><div class="lista" id="lista"></div></section>
 <section class="notas"><h2>Antes de usar</h2><ul id="notas-lista"></ul><p class="muted" id="amostra"></p></section>
@@ -40,6 +49,29 @@ footer{margin-top:64px;padding-top:24px;border-top:1px solid var(--line);font-si
 const fmtData=s=>{const d=new Date(s);return isNaN(d)?s:d.toLocaleDateString('pt-BR')};
 const fmtMB=v=>v>=1?v.toFixed(2).replace('.',',')+' MB':Math.round(v*1024)+' KB';
 let todos=[];
+let legendas=null;
+function modeloPara(v){
+  if(v.observacao)return null;
+  if(v.tipo==='mov')return 'processo';
+  return 'generico';
+}
+function textoLegenda(modeloId,lang){
+  const m=legendas.modelos.find(x=>x.id===modeloId);
+  if(!m)return '';
+  const t=m[lang];
+  return t.texto+'\n\n'+t.hashtags.join(' ');
+}
+function copiarTexto(btn,txt){
+  const done=()=>{btn.textContent='Copiado';setTimeout(()=>{btn.textContent='Copiar legenda';},2000);};
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(done).catch(()=>{fallbackCopiar(txt);done();});}
+  else{fallbackCopiar(txt);done();}
+}
+function fallbackCopiar(txt){
+  const ta=document.createElement('textarea');ta.value=txt;ta.style.position='fixed';ta.style.opacity='0';
+  document.body.append(ta);ta.select();
+  try{document.execCommand('copy');}catch(e){}
+  ta.remove();
+}
 function render(){
   const q=(document.getElementById('busca').value||'').toLowerCase();
   const tipo=document.getElementById('filtro-tipo').value;
@@ -56,6 +88,36 @@ function render(){
     const nome=document.createElement('p');nome.className='nome';nome.textContent=v.nome;left.append(nome);
     const meta=document.createElement('p');meta.className='meta';meta.textContent=v.tipo.toUpperCase()+' · '+fmtMB(v.tamanho_mb)+' · '+fmtData(v.data_modificacao)+' · '+v.formato+' · Aguardando revisão';left.append(meta);
     if(v.observacao){const obs=document.createElement('p');obs.className='obs';const s=document.createElement('strong');s.textContent='Verificar conteúdo antes de usar para Reels. ';obs.append(s);obs.append(document.createTextNode(v.observacao));left.append(obs);}
+    const modeloInicial=legendas?modeloPara(v):null;
+    if(modeloInicial){
+      let modeloAtual=modeloInicial;
+      let langAtual='pt';
+      const leg=document.createElement('div');leg.className='legenda';
+      const tit=document.createElement('p');tit.className='legenda-titulo';leg.append(tit);
+      const txt=document.createElement('p');txt.className='legenda-texto';leg.append(txt);
+      const controles=document.createElement('div');controles.className='legenda-controles';
+      const sel=document.createElement('select');sel.setAttribute('aria-label','Modelo de legenda');
+      for(const m of legendas.modelos){const o=document.createElement('option');o.value=m.id;o.textContent=m.nome;if(m.id===modeloAtual)o.selected=true;sel.append(o);}
+      controles.append(sel);
+      const btnPt=document.createElement('button');btnPt.className='btn';btnPt.type='button';btnPt.textContent='PT';controles.append(btnPt);
+      const btnEn=document.createElement('button');btnEn.className='btn secundario';btnEn.type='button';btnEn.textContent='EN';controles.append(btnEn);
+      const btnCopiar=document.createElement('button');btnCopiar.className='btn secundario';btnCopiar.type='button';btnCopiar.textContent='Copiar legenda';controles.append(btnCopiar);
+      leg.append(controles);
+      const avisoLeg=document.createElement('p');avisoLeg.className='aviso-legenda';avisoLeg.textContent='Sugestão aguardando revisão. Ajuste a legenda após assistir ao vídeo.';leg.append(avisoLeg);
+      const atualizar=()=>{
+        const m=legendas.modelos.find(x=>x.id===modeloAtual);
+        tit.textContent='Sugestão de legenda — '+m.nome+' · aguardando revisão';
+        txt.textContent=textoLegenda(modeloAtual,langAtual);
+        btnPt.className='btn'+(langAtual==='pt'?'':' secundario');
+        btnEn.className='btn'+(langAtual==='en'?'':' secundario');
+      };
+      sel.addEventListener('change',()=>{modeloAtual=sel.value;atualizar();});
+      btnPt.addEventListener('click',()=>{langAtual='pt';atualizar();});
+      btnEn.addEventListener('click',()=>{langAtual='en';atualizar();});
+      btnCopiar.addEventListener('click',()=>copiarTexto(btnCopiar,textoLegenda(modeloAtual,langAtual)));
+      atualizar();
+      left.append(leg);
+    }
     item.append(left);
     const acao=document.createElement('div');acao.className='acao';
     const a=document.createElement('a');a.href=v.link_drive;a.target='_blank';a.rel='noopener noreferrer';a.textContent='Abrir no Drive';acao.append(a);
@@ -73,6 +135,12 @@ async function init(){
   }catch(e){
     document.getElementById('contagem').textContent='Não foi possível carregar dados/acervo-videos.json. Abra a página por um servidor web.';
     return;
+  }
+  try{
+    const r2=await fetch('dados/legendas-videos.json',{cache:'no-cache'});
+    if(r2.ok)legendas=await r2.json();
+  }catch(e){
+    legendas=null;
   }
   const res=dados.resumo;
   document.getElementById('total').textContent=res.total_videos;

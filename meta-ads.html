@@ -16,8 +16,8 @@ label{display:grid;gap:4px}input,select{max-width:100%;padding:8px;border:1px so
 .metrics div{padding:10px;background:#f7f6f3}.metrics dd{margin:0;font-size:22px}.metrics dt{font-size:13px;color:#595959}
 .table{overflow:auto}table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:8px;border-bottom:1px solid #e5e3df}th{font-size:13px}td{min-width:90px}
 [hidden]{display:none!important}@media(max-width:600px){main{padding:24px 16px}section{padding:13px}}
-</style>
-<script src="meta-ads.js" defer></script>
+.sync-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:14px 0}.sync-actions button{border:0;background:#191919;color:white;padding:10px 14px;border-radius:4px;font:inherit;cursor:pointer}.remember{display:flex;align-items:center;gap:8px}.remember input{accent-color:#191919}</style>
+<script src="meta-ads.js?v=20261205-2" defer></script>
 </head>
 <body>
 <main>
@@ -26,7 +26,9 @@ label{display:grid;gap:4px}input,select{max-width:100%;padding:8px;border:1px so
 <section aria-labelledby="sync-title">
 <h2 id="sync-title">Atualização dos dados</h2>
 <p id="sync" role="status">Aguardando importação do Windsor.ai.</p>
-<p class="muted">Use o arquivo privado exportado para esta central. A atualização é manual e vale para esta página enquanto ela estiver aberta.</p>
+<p class="muted">O Windsor atualiza a planilha de origem conforme o agendamento. Esta página não tem acesso autenticado direto à planilha. Importe o relatório privado ou vincule um arquivo local que seja atualizado por um exportador.</p>
+<div class="sync-actions"><label class="remember"><input id="remember-report" type="checkbox"> Lembrar relatório neste navegador (apenas em dispositivo privado)</label><button id="forget-report" type="button">Limpar dados locais</button><button id="watch-report" type="button" hidden>Vincular arquivo local para atualização</button></div><p id="watch-status" class="muted" role="status"></p>
+<p class="muted">O vínculo local verifica o arquivo a cada minuto enquanto a página estiver aberta; não executa o Windsor por conta própria. Não compartilhe o relatório nem a chave de API.</p>
 <label>Importar relatório JSON<input id="report" type="file" accept=".json,application/json"></label>
 <p id="report-error" role="alert" hidden></p>
 </section>

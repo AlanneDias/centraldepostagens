@@ -32,14 +32,14 @@ function saveStore(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{toas
 function toast(t){const e=$("toast");e.textContent=t;e.classList.add("show");setTimeout(()=>e.classList.remove("show"),2200)}
 function safe(s){return String(s??"")}
 function getPreset(platform,block){
- const b=(block||"").toLowerCase(),vertical=/reel|story|vídeo|video/.test(b);
+ const b=(block||"").toLowerCase(),vertical=/reel|stor(y|ies)|vídeo|video/.test(b);
  if(platform==="instagram"){
   if(vertical)return{ratio:"9:16",width:1080,height:1920,mode:"strict",display:"1080 × 1920 px · 9:16",note:"Reels e Stories em tela cheia. Mantenha textos e elementos importantes na área segura."};
   return{ratio:"4:5",width:1080,height:1350,mode:"range",minWidth:1080,minHeight:1350,minRatio:.75,maxRatio:1.91,display:"1080 × 1350 px · 4:5",note:"Padrão recomendado pela Central para Feed e carrossel. O app aceita outras proporções; 4:5 é o canvas escolhido para este fluxo."};
  }
  if(platform==="facebook"){
   if(vertical)return{ratio:"9:16",width:1080,height:1920,mode:"strict",display:"1080 × 1920 px · 9:16",note:"Reels e Stories. Reserve espaço no topo e na base para a interface."};
-  return{ratio:"4:5",width:1080,height:1350,mode:"range",minWidth:600,minHeight:750,minRatio:1/1.91,maxRatio:.8,display:"1080 × 1350 px · 4:5",note:"Formato vertical recomendado para o Feed. Outros formatos entre 1,91:1 e 4:5 também são aceitos."};
+  return{ratio:"4:5",width:1080,height:1350,mode:"range",minWidth:600,minHeight:750,minRatio:.8,maxRatio:1.91,display:"1080 × 1350 px · 4:5",note:"Formato vertical recomendado para o Feed. Outros formatos entre 1,91:1 e 4:5 também são aceitos."};
  }
  if(platform==="pinterest")return{ratio:"2:3",width:1000,height:1500,mode:"strict",display:"1000 × 1500 px · 2:3",note:"Pin padrão. Proporções mais altas que 2:3 podem ser cortadas no feed."};
  if(platform==="linkedin")return{ratio:"4:5",width:1080,height:1350,mode:"range",minWidth:552,minHeight:276,minRatio:1/3,maxRatio:3,display:"1080 × 1350 px · 4:5",note:"Canvas recomendado pela Central para post com imagem. O LinkedIn aceita proporções de 3:1 a 4:5 e recomenda 1080 px de largura."};

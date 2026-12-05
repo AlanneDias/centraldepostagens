@@ -160,40 +160,60 @@ function render() {
   for (const [key, title] of detailGroups) result.append(detailTable(key, title, report.groups[key]?.filter(matches)));
 }
 
-let importAttempt = 0;
-byId("report").addEventListener("change", async event => {
-  const input = event.currentTarget;
-  const file = input.files[0];
-  if (!file) return;
-  const attempt = ++importAttempt;
-  input.value = "";
-  const error = byId("report-error");
-  error.hidden = true;
-  try {
-    if (file.size > 25 * 1024 * 1024) throw Error("Arquivo muito grande.");
-    const next = parseReport(JSON.parse(await file.text()));
-    if (attempt !== importAttempt) return;
-    report = next;
-    const accounts = byId("account");
-    accounts.replaceChildren(new Option("Todas as contas", ""));
-    for (const {id, name} of report.accounts) accounts.add(new Option(name, id));
-    for (const [id, date] of [["start", report.start], ["end", report.end]]) {
-      const field = byId(id);
-      field.min = report.start;
-      field.max = report.end;
-      field.value = date;
-    }
-    byId("filters").hidden = false;
-    byId("sync").textContent = "Relatório importado · gerado em " + dateFormat.format(new Date(report.fetchedAt)) +
-      " (Brasília) · cobertura de " + report.start.split("-").reverse().join("/") + " a " + report.end.split("-").reverse().join("/") + ".";
-    render();
-  } catch {
-    if (attempt !== importAttempt) return;
-    error.textContent = report
-      ? "Falha na importação. O relatório anterior continua em uso."
-      : "Falha na importação. Selecione um arquivo JSON exportado para esta central.";
-    error.hidden = false;
-  }
+const cacheKey="studio-meta-private-report-v1";
+let importAttempt=0, watchHandle=null, watchTimer=null, lastModified=null, watchBusy=false;
+function remember(){
+ if(!byId("remember-report").checked||!report)return;
+ try{localStorage.setItem(cacheKey,JSON.stringify(report));}
+ catch{byId("watch-status").textContent="Não foi possível guardar o relatório localmente.";}
+}
+function activateReport(next, origin){
+ report=parseReport(next);
+ const accounts=byId("account"), previous=accounts.value, startField=byId("start"),endField=byId("end");
+ const oldStart=startField.value,oldEnd=endField.value;
+ accounts.replaceChildren(new Option("Todas as contas",""));
+ for(const {id,name} of report.accounts)accounts.add(new Option(name,id));
+ if(report.accounts.some(a=>a.id===previous))accounts.value=previous;
+ startField.min=endField.min=report.start;startField.max=endField.max=report.end;
+ startField.value=oldStart>=report.start&&oldStart<=report.end?oldStart:report.start;
+ endField.value=oldEnd>=startField.value&&oldEnd<=report.end?oldEnd:report.end;
+ byId("filters").hidden=false;
+ byId("report-error").hidden=true;
+ byId("sync").textContent=origin+" · relatório gerado em "+dateFormat.format(new Date(report.fetchedAt))+" (Brasília) · cobertura de "+report.start.split("-").reverse().join("/")+" a "+report.end.split("-").reverse().join("/")+".";
+ remember();render();
+}
+async function readReport(file,origin,attempt){
+ if(file.size>25*1024*1024)throw Error("Arquivo muito grande.");
+ const next=parseReport(JSON.parse(await file.text()));
+ if(attempt!==importAttempt)return false;
+ activateReport(next,origin);return true;
+}
+function stopWatch(){if(watchTimer!==null)clearInterval(watchTimer);watchTimer=null;watchHandle=null;lastModified=null;}
+byId("report").addEventListener("change",async event=>{
+ const input=event.currentTarget,file=input.files[0];if(!file)return;input.value="";
+ const attempt=++importAttempt;stopWatch();
+ try{await readReport(file,"Relatório importado",attempt);byId("watch-status").textContent="";}
+ catch{if(attempt!==importAttempt)return;const error=byId("report-error");error.textContent=report?"Falha na importação. O relatório anterior continua em uso.":"Arquivo JSON incompatível.";error.hidden=false;}
 });
+byId("remember-report").addEventListener("change",()=>{
+ if(byId("remember-report").checked)remember();else try{localStorage.removeItem(cacheKey)}catch{}
+});
+byId("forget-report").addEventListener("click",()=>{
+ ++importAttempt;stopWatch();try{localStorage.removeItem(cacheKey)}catch{}
+ report=undefined;byId("remember-report").checked=false;byId("filters").hidden=true;byId("performance").replaceChildren();byId("performance").hidden=true;byId("filter-error").hidden=true;byId("report-error").hidden=true;byId("sync").textContent="Nenhum relatório carregado.";byId("watch-status").textContent="Relatório removido deste painel e do armazenamento local.";
+});
+async function refreshWatched(){
+ if(!watchHandle||watchBusy)return;watchBusy=true;const handle=watchHandle;
+ try{const f=await handle.getFile();if(handle!==watchHandle)return;if(f.lastModified!==lastModified){const attempt=++importAttempt;if(await readReport(f,"Arquivo local vinculado",attempt)){lastModified=f.lastModified;}}byId("watch-status").textContent="Arquivo local monitorado enquanto a página estiver aberta. Última verificação: "+dateFormat.format(new Date());}
+ catch{if(handle===watchHandle)byId("watch-status").textContent="Não foi possível ler o arquivo atualizado. O relatório anterior foi preservado.";}
+ finally{watchBusy=false;}
+}
+if(typeof window.showOpenFilePicker==="function"){
+ const b=byId("watch-report");b.hidden=false;b.addEventListener("click",async()=>{
+ try{const [handle]=await window.showOpenFilePicker({multiple:false,types:[{description:"Relatório Meta Ads",accept:{"application/json":[".json"]}}]});if(!handle)return;stopWatch();watchHandle=handle;await refreshWatched();watchTimer=setInterval(refreshWatched,60000);}
+ catch(e){if(e.name!=="AbortError")byId("watch-status").textContent="Vínculo não disponível neste navegador. Use a importação.";}
+ });
+}
+try{const saved=localStorage.getItem(cacheKey);if(saved){byId("remember-report").checked=true;activateReport(JSON.parse(saved),"Último relatório guardado");}}catch{try{localStorage.removeItem(cacheKey)}catch{}}
 byId("filters").addEventListener("input", render);
 byId("filters").addEventListener("submit", event => event.preventDefault());

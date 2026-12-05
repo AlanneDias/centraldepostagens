@@ -15,7 +15,7 @@ Material para qualquer pessoa ou IA ajudar a criar e publicar posts do Studio Al
 | `simulador.html` | Simulação de posts e carrosséis, prévia de feed 3 × 3, edição local de legendas, checagem de resolução e aprovação manual. “Liberado para postagem” não publica nem agenda. As aprovações ficam no navegador e podem ser exportadas. |
 | `docs/padroes-de-formatos.md` | Dimensões recomendadas por rede, distinção entre recomendações editoriais e limites oficiais, e links de referência. |
 | `dados/media-manifest.json` | Índice das imagens e vídeos disponíveis em `midia/` para o simulador. |
-| `dados/projetos.json` | 17 projetos (8 sites, 7 identidades visuais, 2 de monograma). Para cada projeto e cada rede: guia de postagem, textos em português e inglês, hashtags, palavras-chave e quais mídias usar. |
+| `dados/projetos.json` | 16 projetos (7 sites, 7 identidades visuais, 2 de monograma). Para cada projeto e cada rede: guia de postagem, textos em português e inglês, hashtags, palavras-chave e quais mídias usar. |
 | `dados/hashtags.json` | Hashtags gerais por tipo (site, idv, mono), em PT e EN. |
 | `dados/behance-projetos.json` | Projetos do Behance com descrição, tags e links diretos das imagens (servem de `image_url` para Pins). |
 | `dados/pinterest-pastas.json` | IDs das pastas do Pinterest. |
@@ -47,9 +47,9 @@ Claude e ChatGPT (e outras IAs) contribuem aqui. Para ninguém apagar o trabalho
 2. **Pouca propaganda.** No máximo um crédito pequeno "alannedias.com". Sem títulos grandes nem botão de orçamento na arte.
 3. **Nos sites, mostrar a interação.** O diferencial é o site sendo usado: arrastar o vestido até a cesta (Bibilica), montar o bem-casado (Renata), arara de looks (EVY), formulário de agendamento (UNORA).
 4. **Todo post é de venda: sempre com CTA.** Legenda termina com chamada clara ("Peça seu orçamento em alannedias.com/orcamento", "Peça o seu monograma em alannedias.com/monograma"). Carrosséis e vídeos terminam com uma tela de CTA nas cores do cliente.
-5. **Imagem ocupa o quadro inteiro.** Nada de faixas borradas ou bordas pretas; corte a imagem se preciso. Imagens pequenas devem ser ampliadas (super-resolução) antes de usar.
+5. **Imagem ocupa o quadro inteiro.** Nada de faixas borradas ou bordas pretas; corte a imagem se preciso. Não ampliar arquivos pequenos para preencher a arte: medir os pixels úteis de cada recorte e revisar nitidez visual.
 6. **Só imagens bonitas ("aesthetic")**: mockups com luz e textura. Nada de logo solto em fundo liso, folhas de ícones ou paletas.
-7. **Textos em português e inglês.** O inglês vale para Dribbble e galerias; o português, para Instagram, Facebook e TikTok.
+7. **Textos em português e inglês.** Inglês para Pinterest, Behance, Dribbble e galerias internacionais; português para Instagram, Facebook, TikTok, Threads e LinkedIn. Utilize as versões existentes do banco.
 
 ## Regras do Pinterest (baseadas nos dados)
 

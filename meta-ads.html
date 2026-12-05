@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meta Ads | Central de Marketing</title>
+<style>
+:root{color:#191919;background:#faf9f7;font:15px/1.5 Arial,sans-serif}
+*{box-sizing:border-box}body{margin:0}main{max-width:1320px;margin:auto;padding:40px}
+h1{font-size:clamp(32px,5vw,56px);letter-spacing:-.05em;font-weight:500;margin:0}
+h2{font-size:20px;font-weight:500;margin:0 0 12px}a{color:inherit}nav{display:flex;gap:18px;flex-wrap:wrap;margin-bottom:24px}
+p{margin:0 0 12px}.muted{color:#595959;font-size:13px}.filters{display:flex;flex-wrap:wrap;gap:12px;align-items:end;margin:20px 0}
+label{display:grid;gap:4px}input,select{max-width:100%;padding:8px;border:1px solid #d5d2cc;border-radius:4px;background:white;color:inherit;font:inherit}
+:focus-visible{outline:2px solid #555;outline-offset:3px}section{margin:22px 0;padding:18px;background:white;border:1px solid #e5e3df;border-radius:5px}
+.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:14px;margin:0}
+.metrics div{padding:10px;background:#f7f6f3}.metrics dd{margin:0;font-size:22px}.metrics dt{font-size:13px;color:#595959}
+.table{overflow:auto}table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:8px;border-bottom:1px solid #e5e3df}th{font-size:13px}td{min-width:90px}
+[hidden]{display:none!important}@media(max-width:600px){main{padding:24px 16px}section{padding:13px}}
+</style>
+<script src="meta-ads.js" defer></script>
+</head>
+<body>
+<main>
+<nav aria-label="Central de Marketing"><a href="index.html">Central de Marketing</a><a href="simulador.html">Fila e aprovações</a><a href="index.html#acervo">Acervo</a></nav>
+<header><p class="muted">Studio Alanne Dias</p><h1>Meta Ads</h1><p>Desempenho das contas de anúncios · somente leitura</p></header>
+<section aria-labelledby="sync-title">
+<h2 id="sync-title">Atualização dos dados</h2>
+<p id="sync" role="status">Aguardando importação do Windsor.ai.</p>
+<p class="muted">Use o arquivo privado exportado para esta central. A atualização é manual e vale para esta página enquanto ela estiver aberta.</p>
+<label>Importar relatório JSON<input id="report" type="file" accept=".json,application/json"></label>
+<p id="report-error" role="alert" hidden></p>
+</section>
+<form id="filters" class="filters" hidden>
+<label>Conta<select id="account"><option value="">Todas as contas</option></select></label>
+<label>Início<input id="start" type="date" required></label>
+<label>Fim<input id="end" type="date" required></label>
+</form>
+<p id="filter-error" role="status" hidden></p>
+<div id="performance" hidden></div>
+<section aria-labelledby="sales-title">
+<h2 id="sales-title">Resultados comerciais</h2>
+<p><strong>Vendas confirmadas e ROAS real</strong> · indisponíveis até a conciliação com registros comerciais de vendas pagas e vinculadas a anúncios.</p>
+<p class="muted">Compras, receita e retorno atribuídos pelo Meta seguem a atribuição da plataforma. O ROAS real usa a receita confirmada vinculada aos anúncios dividida pelo gasto do mesmo período e moeda.</p>
+</section>
+</main>
+</body>
+</html>
